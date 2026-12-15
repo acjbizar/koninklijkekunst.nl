@@ -29,58 +29,18 @@
     <link rel="manifest" href="https://koninklijkekunst.nl/manifest.webmanifest">
     <title>Koninklijke Kunst</title>
     <style>
-        *{border:0;margin:0;outline:0;padding:0;-webkit-tap-highlight-color: rgba(0,0,0,0)}
-        body,div,html{cursor:pointer;display:block}
-        body{background:#000;border:1px solid gold;bottom:0;left:0;position:absolute;right:0;top:0}
-        div{height:100%;left:0;position:absolute;top:0;visibility:hidden;width:100%}
+        *{border:0;margin:0;padding:0;-webkit-tap-highlight-color:transparent}
         html{background:#000;height:100%;overflow:hidden}
-        #p1{background:url('p1.gif') #fff repeat}
-        #p2{background:url('p2.gif') #fff repeat}
-        #p3{background:url('p3.gif') #fff repeat}
-        #p4{background:url('p4.gif') #fff repeat}
-        #p5{background:url('p5.gif') #fff repeat}
-        #p6{background:url('p6.gif') #fff repeat}
-        #p7{background:url('p7.gif') #fff repeat}
-        #p8{background:url('p8.gif') #fff repeat}
-        #p9{background:url('p9.gif') #fff repeat}
-        #p10{background:url('p10.gif') #fff repeat}
-        #p11{background:url('p11.gif') #fff repeat}
+        body{background:#000;border:1px solid gold;bottom:0;cursor:pointer;left:0;position:absolute;right:0;top:0;touch-action:manipulation}
+        #floor{appearance:none;-webkit-appearance:none;background:#000 url("data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAAIAAAACAQAAAABazTCJAAAADElEQVR4nGNwYHIAAAEIAIMYhovOAAAAAElFTkSuQmCC") repeat 0 0;bottom:0;cursor:pointer;display:block;height:100%;left:0;overflow:hidden;position:absolute;right:0;top:0;width:100%;touch-action:manipulation}
+        #floor::-moz-focus-inner{border:0;padding:0}
+        #floor:focus{outline:2px solid gold;outline-offset:-3px}
+        #floor:focus:not(:focus-visible){outline:none}
+        #floor span{background:#fff;display:block;position:absolute}
     </style>
     <script async src="https://www.googletagmanager.com/gtag/js?id=UA-36569769-3"></script>
     <script>
         "use strict";
-
-        var p = 0;
-        var s;
-
-        window.onload = function(){
-            var content = document.getElementById('content');
-            ++p;
-            document.getElementById('p' + p).style.visibility = 'visible';
-            s = Math.pow(2, p);
-        };
-
-        window.onclick = function()
-        {
-
-            if(s >= window.innerWidth || s >= window.innerHeight || p > 11)
-            {
-                p = 0;
-                var x = document.getElementsByTagName('div');
-
-                for(var i = 0; i < x.length; ++i)
-                {
-                    x[i].style.visibility = 'hidden';
-                }
-            }
-            else
-            {
-                ++p;
-                document.getElementById('p' + p).style.visibility = 'visible';
-            }
-
-            s = Math.pow(2, p);
-        };
 
         window.dataLayer = window.dataLayer || [];
         function gtag(){dataLayer.push(arguments);}
@@ -110,17 +70,8 @@
         }
     </script>
 </head>
-<body id=content>
-<div id=p1></div>
-<div id=p2></div>
-<div id=p3></div>
-<div id=p4></div>
-<div id=p5></div>
-<div id=p6></div>
-<div id=p7></div>
-<div id=p8></div>
-<div id=p9></div>
-<div id=p10></div>
-<div id=p11></div>
+<body id="content">
+<button id="floor" type="button" aria-label="Klik of tik om te bouwen"></button>
+<script src="floor.js"></script>
 </body>
 </html>
