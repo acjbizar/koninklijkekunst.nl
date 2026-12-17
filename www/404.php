@@ -14,7 +14,7 @@
         *{border:0;margin:0;outline:0;padding:0;text-decoration:none}
         a{color:#00f}
         abbr{font-variant:small-caps;letter-spacing:.0625em;margin-right:-.0625em;text-rendering:optimizeSpeed}
-        body{background:url('p9.gif') #fff -512px 0 repeat;border:1px solid gold;bottom:0;left:0;position:absolute;right:0;top:0}
+        body{background:#fff url("data:image/svg+xml,%3Csvg%20xmlns%3D%22http%3A%2F%2Fwww.w3.org%2F2000%2Fsvg%22%20width%3D%221024%22%20height%3D%221024%22%3E%3Cpath%20fill%3D%22black%22%20d%3D%22M512%200h512v512H512zM0%20512h512v512H0z%22%2F%3E%3C%2Fsvg%3E") 0 0 repeat;border:1px solid gold;bottom:0;left:0;position:absolute;right:0;top:0}
         cite,dfn,em,i,var{font-style:italic}
         footer{display:block;margin:1.5em 0 0 0}
         h1{font:bold 1.5em/1 'Helvetica Neue',Arial,sans-serif,serif;margin:0 0 1em 0;text-transform:uppercase}
